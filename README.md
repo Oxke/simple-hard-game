@@ -108,6 +108,7 @@ Interpretation of result values:
 
 ## Notes
 
-- The script is intentionally compact and oriented to experimentation.
-- For reproducible analysis, run with the same starting state and settings.
-- Computational cost grows quickly with depth due to branching (`x` or `o` each move).
+- You are free to use this code however you want
+- You are welcome to send pull requests to make improvements, as this is a tiny
+  set of tools meant for experimenting, without many thoughts on performance
+  
