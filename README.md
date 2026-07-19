@@ -19,14 +19,19 @@ The repository’s core logic is in `xoxox_game.py`, centered on the `Game` clas
 
 Main features include:
 
-- **Game state representation** (`Game.state`, `Game.player`)
-- **Move application** (`move`)
-- **Win/draw detection** (`status`)
-- **Game-tree evaluation** (`value`, `_value`)
-- **Optimal-play extraction** (`optimal`, `_optimal`, `_best_move`, `best_move`)
-- **Enumeration utilities** (`number_games`, `longest_games`)
-- **Human vs computer CLI play** (`play_against_computer`)
-- **Summary/statistics reporting** (`statistics`, `print_statistics`)
+- **Game state representation** (`Game.state`: the string representing the game, `Game.player`: who has to play the next move, 1 is Player 1 and -1 is Player 2)
+- **Move application**: `move` takes in input a move and returns the Game
+  instance after such move
+- **Win/draw detection** `status` detects if game ended and how (1 = P1 Won, -1 = P2 Won, 0 = not finished, 2 = draw)
+- **Game-tree evaluation** `value` recursively analyzes moves and
+  returns (1 if P1 will win, -1 if P2 will win and 0 if either there will be a
+  draw or the branch of the search tree has been cut as too deep)
+- **Optimal-play extraction** `optimal` returns the optimal game, `best_move`
+  the best next move
+- **Enumeration utilities** `number_games`, `longest_games`: respectively the
+  number of games and longest games one could play starting from this position
+- **Human vs computer CLI play** `play_against_computer`
+- **Summary/statistics reporting** `statistics`, `print_statistics`
 
 The script uses regular expressions to detect each player's pattern condition and minimax-like recursion to evaluate best outcomes under optimal play.
 
