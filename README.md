@@ -110,5 +110,5 @@ Interpretation of result values:
 
 - You are free to use this code however you want
 - You are welcome to send pull requests to make improvements, as this is a tiny
-  set of tools meant for experimenting, without many thoughts on performance
+  set of tools meant for experimenting, without much thought on performance
   
